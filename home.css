@@ -114,7 +114,7 @@ p5{
     .image{
         position: absolute;
         top: 79px;
-        width: 450px;
+        width: max-content;
         height: 350px;
         left: 0px;
     }
@@ -167,4 +167,5 @@ p5{
     p2{
         font-size: large;
     }
+
 }
